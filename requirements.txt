@@ -1,0 +1,29 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+pydantic
+
+# Gemini
+google-genai
+
+# Vector DB
+chromadb
+
+# LangGraph + LangSmith
+langgraph
+langsmith
+langchain-core
+langchain-google-genai
+
+# Ragas evaluation
+ragas
+tiktoken
+datasets
+
+# Utilities
+python-dotenv
+httpx
+tenacity
+
+# UI
+streamlit

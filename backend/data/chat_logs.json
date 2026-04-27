@@ -1,0 +1,332 @@
+{
+  "sessions": [
+    {
+      "session_id": "sess_001",
+      "user_id": "user_42",
+      "channel": "web",
+      "created_at": "2025-03-01T09:00:00Z",
+      "conversations": [
+        {
+          "turn": 1,
+          "role": "user",
+          "message": "Hi, I can't log into my account. It keeps saying invalid password even though I just reset it.",
+          "timestamp": "2025-03-01T09:00:12Z"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "message": "I'm sorry to hear that. Password resets sometimes take a few minutes to propagate. Could you try clearing your browser cache and attempting again?",
+          "timestamp": "2025-03-01T09:00:30Z"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "message": "I tried that and still getting the same error. This is really frustrating.",
+          "timestamp": "2025-03-01T09:01:45Z"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "message": "I understand your frustration. Let me escalate this to our account security team. They will reach out within 2 hours.",
+          "timestamp": "2025-03-01T09:02:00Z"
+        }
+      ],
+      "resolved": false,
+      "topic": "login_issue",
+      "sentiment": "negative"
+    },
+    {
+      "session_id": "sess_002",
+      "user_id": "user_87",
+      "channel": "mobile",
+      "created_at": "2025-03-01T10:15:00Z",
+      "conversations": [
+        {
+          "turn": 1,
+          "role": "user",
+          "message": "Your new dashboard update is amazing! So much faster than before.",
+          "timestamp": "2025-03-01T10:15:05Z"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "message": "Thank you so much! We worked hard on the performance improvements. Is there anything specific you'd like to share with our team?",
+          "timestamp": "2025-03-01T10:15:20Z"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "message": "The charts load instantly now. Only suggestion is to add a dark mode option.",
+          "timestamp": "2025-03-01T10:16:00Z"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "message": "Dark mode is actually on our roadmap for Q2! I'll log your interest to help prioritize it.",
+          "timestamp": "2025-03-01T10:16:15Z"
+        }
+      ],
+      "resolved": true,
+      "topic": "product_feedback",
+      "sentiment": "positive"
+    },
+    {
+      "session_id": "sess_003",
+      "user_id": "user_15",
+      "channel": "web",
+      "created_at": "2025-03-02T14:00:00Z",
+      "conversations": [
+        {
+          "turn": 1,
+          "role": "user",
+          "message": "I was charged twice for my subscription this month. This needs to be fixed immediately.",
+          "timestamp": "2025-03-02T14:00:10Z"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "message": "I sincerely apologize for the double charge. I can see the duplicate transaction on your account. I'm initiating a refund right now.",
+          "timestamp": "2025-03-02T14:00:45Z"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "message": "How long will the refund take?",
+          "timestamp": "2025-03-02T14:01:20Z"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "message": "The refund will appear in 3-5 business days. You'll receive an email confirmation shortly.",
+          "timestamp": "2025-03-02T14:01:35Z"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "message": "Okay, I also noticed the invoice history page is broken. Nothing loads there.",
+          "timestamp": "2025-03-02T14:02:10Z"
+        },
+        {
+          "turn": 6,
+          "role": "assistant",
+          "message": "Thank you for flagging that. I'm logging a bug report for the invoice history page. Our engineering team will investigate.",
+          "timestamp": "2025-03-02T14:02:30Z"
+        }
+      ],
+      "resolved": true,
+      "topic": "billing_issue",
+      "sentiment": "negative"
+    },
+    {
+      "session_id": "sess_004",
+      "user_id": "user_63",
+      "channel": "mobile",
+      "created_at": "2025-03-03T08:30:00Z",
+      "conversations": [
+        {
+          "turn": 1,
+          "role": "user",
+          "message": "How do I export my data to CSV? I need it for a report.",
+          "timestamp": "2025-03-03T08:30:15Z"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "message": "You can export to CSV from Settings > Data > Export. Choose your date range and click Download.",
+          "timestamp": "2025-03-03T08:30:40Z"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "message": "I don't see a Data option under Settings. Is this a premium feature?",
+          "timestamp": "2025-03-03T08:31:00Z"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "message": "You're right, CSV export is available on Pro and Business plans. You're currently on the Starter plan.",
+          "timestamp": "2025-03-03T08:31:20Z"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "message": "That should be mentioned more clearly. I feel misled by the marketing page.",
+          "timestamp": "2025-03-03T08:32:00Z"
+        }
+      ],
+      "resolved": false,
+      "topic": "feature_confusion",
+      "sentiment": "negative"
+    },
+    {
+      "session_id": "sess_005",
+      "user_id": "user_29",
+      "channel": "web",
+      "created_at": "2025-03-04T11:00:00Z",
+      "conversations": [
+        {
+          "turn": 1,
+          "role": "user",
+          "message": "The API response times have been terrible this week. Sometimes takes 10+ seconds.",
+          "timestamp": "2025-03-04T11:00:05Z"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "message": "I apologize for the degraded API performance. We had a infrastructure issue between March 2-4 that has now been resolved.",
+          "timestamp": "2025-03-04T11:00:30Z"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "message": "This caused failures in our production system. We need a post-mortem document.",
+          "timestamp": "2025-03-04T11:01:10Z"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "message": "Absolutely. I'm escalating this to our Enterprise support team. They will send a detailed incident report within 24 hours.",
+          "timestamp": "2025-03-04T11:01:40Z"
+        }
+      ],
+      "resolved": true,
+      "topic": "api_performance",
+      "sentiment": "negative"
+    },
+    {
+      "session_id": "sess_006",
+      "user_id": "user_71",
+      "channel": "mobile",
+      "created_at": "2025-03-05T16:20:00Z",
+      "conversations": [
+        {
+          "turn": 1,
+          "role": "user",
+          "message": "I love the new notification settings. Finally can silence things after hours!",
+          "timestamp": "2025-03-05T16:20:10Z"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "message": "So glad you're enjoying the quiet hours feature! We launched it based on user feedback.",
+          "timestamp": "2025-03-05T16:20:25Z"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "message": "One thing though, the mobile app crashes when I try to edit notification templates.",
+          "timestamp": "2025-03-05T16:21:00Z"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "message": "Thank you for reporting that crash. Could you share your device model and app version? I'll file a bug report.",
+          "timestamp": "2025-03-05T16:21:20Z"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "message": "iPhone 15, app version 3.2.1",
+          "timestamp": "2025-03-05T16:21:45Z"
+        },
+        {
+          "turn": 6,
+          "role": "assistant",
+          "message": "Got it. Bug filed. Our iOS team will prioritize this for the 3.2.2 patch releasing next week.",
+          "timestamp": "2025-03-05T16:22:00Z"
+        }
+      ],
+      "resolved": true,
+      "topic": "mobile_bug",
+      "sentiment": "mixed"
+    },
+    {
+      "session_id": "sess_007",
+      "user_id": "user_54",
+      "channel": "web",
+      "created_at": "2025-03-06T09:45:00Z",
+      "conversations": [
+        {
+          "turn": 1,
+          "role": "user",
+          "message": "Can I upgrade from Pro to Business mid-cycle? Will I be charged prorated?",
+          "timestamp": "2025-03-06T09:45:10Z"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "message": "Yes! Upgrades are prorated. You'll only pay the difference for the remaining days in your billing cycle.",
+          "timestamp": "2025-03-06T09:45:30Z"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "message": "Perfect. What additional features do I get with Business?",
+          "timestamp": "2025-03-06T09:46:00Z"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "message": "Business adds: SSO, audit logs, custom roles, 5x higher API rate limits, dedicated support, and SLA guarantees.",
+          "timestamp": "2025-03-06T09:46:20Z"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "message": "The SSO part is what I need. Going to upgrade now. Thanks!",
+          "timestamp": "2025-03-06T09:47:00Z"
+        }
+      ],
+      "resolved": true,
+      "topic": "upgrade_inquiry",
+      "sentiment": "positive"
+    },
+    {
+      "session_id": "sess_008",
+      "user_id": "user_93",
+      "channel": "web",
+      "created_at": "2025-03-07T13:00:00Z",
+      "conversations": [
+        {
+          "turn": 1,
+          "role": "user",
+          "message": "I keep getting 401 errors when calling the /reports endpoint. My API key is correct.",
+          "timestamp": "2025-03-07T13:00:15Z"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "message": "401 errors with a valid key usually indicate a permission scope issue. What scopes does your API key have?",
+          "timestamp": "2025-03-07T13:00:45Z"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "message": "It has read:all and write:all. Shouldn't that be enough?",
+          "timestamp": "2025-03-07T13:01:20Z"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "message": "The /reports endpoint requires the reports:read scope specifically. We recently split the scopes for security reasons. Please regenerate your key with reports:read added.",
+          "timestamp": "2025-03-07T13:01:50Z"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "message": "That fixed it! But this scope change was not in any changelog. That is poor communication.",
+          "timestamp": "2025-03-07T13:03:00Z"
+        },
+        {
+          "turn": 6,
+          "role": "assistant",
+          "message": "You're absolutely right, and I apologize. We should have communicated this change. I'm logging this as feedback for our developer relations team.",
+          "timestamp": "2025-03-07T13:03:20Z"
+        }
+      ],
+      "resolved": true,
+      "topic": "api_auth_issue",
+      "sentiment": "negative"
+    }
+  ]
+}
